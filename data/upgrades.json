@@ -1,0 +1,63 @@
+[
+    { "id": "SharpCrystal1", "name": "Focused Crystal Tip", "description": "Increases click efficiency.", "type": "click", "bonus": 2, "cost": 100, "requiredCount": 0 },
+    { "id": "AmuletGloves", "name": "Amulet-Woven Gloves", "description": "Magical gloves double your Mana gain per click.", "type": "click", "bonus": 2, "cost": 5000, "requiredCount": 10, "requiredBuilding": "Apprentice" },
+    { "id": "MysticTouch", "name": "Mystic Touch", "description": "Enhances the synergy between your hand and the Crystal.", "type": "click", "bonus": 3, "cost": 100000, "requiredCount": 50, "requiredBuilding": "Tower" },
+    { "id": "AetherSynergy", "name": "Aetheric Synergy", "description": "Gain 1% of your total MPS as Mana Per Click.", "type": "click_mps", "bonus": 0.01, "cost": 1000000, "requiredCount": 100, "requiredBuilding": "Portal" },
+    { "id": "CosmicVibration", "name": "Cosmic Vibration", "description": "The Crystal resonates with power.", "type": "click", "bonus": 5, "cost": 50000000, "requiredCount": 200, "requiredBuilding": "Golem" },
+    { "id": "SoulBoundTap", "name": "Soul-Bound Tap", "description": "Clicking is now an act of will.", "type": "click", "bonus": 7, "cost": 500000000, "requiredCount": 1, "requiredBuilding": "Nexus" },
+    { "id": "VoidAttunement", "name": "Void Attunement", "description": "Your clicks draw energy directly from the Void.", "type": "click", "bonus": 10, "cost": 10000000000, "requiredCount": 10, "requiredBuilding": "Plane" },
+    { "id": "TimelessClick", "name": "Timeless Click", "description": "Clicks echo through past and future.", "type": "click", "bonus": 15, "cost": 100000000000, "requiredCount": 20, "requiredBuilding": "Forge" },
+    { "id": "InfiniteSourceTap", "name": "Infinite Source Tap", "description": "Tapping into the Grand Rune's power source.", "type": "click", "bonus": 25, "cost": 500000000000, "requiredCount": 5, "requiredBuilding": "Grand" },
+    { "id": "UltimateHand", "name": "Hand of Creation", "description": "The final form of manual Mana generation.", "type": "click", "bonus": 50, "cost": 5000000000000, "requiredCount": 10, "requiredBuilding": "Grand" },
+
+    { "id": "StableFlow1", "name": "Stable Mana Flow I", "description": "A basic understanding of Mana flow.", "type": "global_mps", "bonus": 1.1, "cost": 500, "requiredTotalMana": 500 },
+    { "id": "RuneMastery1", "name": "Rune Mastery I", "description": "Increases all passive production by 50%.", "type": "global_mps", "bonus": 1.5, "cost": 5000, "requiredTotalMana": 5000 },
+    { "id": "EldersKnowledge", "name": "Elders' Lost Knowledge", "description": "Doubles the efficiency of all production.", "type": "global_mps", "bonus": 2, "cost": 1000000, "requiredTotalMana": 1000000 },
+    { "id": "PlanetaryAlign", "name": "Planetary Alignment", "description": "Harnesses cosmic forces for a 3x boost.", "type": "global_mps", "bonus": 3, "cost": 20000000, "requiredTotalMana": 20000000 },
+    { "id": "GrandAura", "name": "Grand Mana Aura", "description": "A massive, sustained boost to production.", "type": "global_mps", "bonus": 5, "cost": 1000000000, "requiredTotalMana": 1000000000 },
+    { "id": "SingularityEfficiency", "name": "Singularity Efficiency", "description": "Massively improves the output of all structures.", "type": "global_mps", "bonus": 7, "cost": 50000000000, "requiredTotalMana": 50000000000 },
+    { "id": "HyperdriveOutput", "name": "Hyperdrive Output", "description": "Mana production transcends current limits.", "type": "global_mps", "bonus": 10, "cost": 250000000000, "requiredTotalMana": 250000000000 },
+    { "id": "CosmicExpansion", "name": "Cosmic Expansion", "description": "Every building is 20 times more effective.", "type": "global_mps", "bonus": 20, "cost": 1000000000000, "requiredTotalMana": 1000000000000 },
+    { "id": "DivineIntervention", "name": "Divine Intervention", "description": "The peak of global production.", "type": "global_mps", "bonus": 50, "cost": 100000000000000, "requiredTotalMana": 100000000000000 },
+    { "id": "UltimateGenesis", "name": "Ultimate Genesis", "description": "Unleashes the full potential of all your sources.", "type": "global_mps", "bonus": 100, "cost": 10000000000000000, "requiredTotalMana": 10000000000000000 },
+  
+    { "id": "Dust1", "name": "Dust Compaction", "description": "Arcane Dust output x 2.", "type": "building", "target": "ArcaneDust", "bonus": 2, "cost": 50, "requiredCount": 5 },
+    { "id": "Dust2", "name": "Micro-Crystallization", "description": "Arcane Dust output x 3.", "type": "building", "target": "ArcaneDust", "bonus": 3, "cost": 150, "requiredCount": 25 },
+    { "id": "Dust3", "name": "Eternal Whisper", "description": "Arcane Dust output x 5.", "type": "building", "target": "ArcaneDust", "bonus": 5, "cost": 500, "requiredCount": 50 },
+  
+    { "id": "Appr1", "name": "Magic Library", "description": "Apprentice Mage output x 2.", "type": "building", "target": "Apprentice", "bonus": 2, "cost": 5000, "requiredCount": 10 },
+    { "id": "Appr2", "name": "Daily Practice", "description": "Apprentice Mage output x 3.", "type": "building", "target": "Apprentice", "bonus": 3, "cost": 50000, "requiredCount": 50 },
+    { "id": "Appr3", "name": "Advanced Curriculum", "description": "Apprentice Mage output x 5.", "type": "building", "target": "Apprentice", "bonus": 5, "cost": 250000, "requiredCount": 100 },
+  
+    { "id": "Tower1", "name": "High Foundation", "description": "Mana Tower output x 2.", "type": "building", "target": "Tower", "bonus": 2, "cost": 75000, "requiredCount": 10 },
+    { "id": "Tower2", "name": "Tower Network", "description": "Mana Tower output x 3.", "type": "building", "target": "Tower", "bonus": 3, "cost": 350000, "requiredCount": 40 },
+    { "id": "Tower3", "name": "Energy Amplifier", "description": "Mana Tower output x 5.", "type": "building", "target": "Tower", "bonus": 5, "cost": 1500000, "requiredCount": 80 },
+  
+    { "id": "Portal1", "name": "Aether Stabilization", "description": "Aether Gate output x 2.", "type": "building", "target": "Portal", "bonus": 2, "cost": 1000000, "requiredCount": 15 },
+    { "id": "Portal2", "name": "Dimensional Control", "description": "Aether Gate output x 4.", "type": "building", "target": "Portal", "bonus": 4, "cost": 8000000, "requiredCount": 50 },
+    { "id": "Portal3", "name": "Permanent Rift", "description": "Aether Gate output x 8.", "type": "building", "target": "Portal", "bonus": 8, "cost": 50000000, "requiredCount": 100 },
+  
+    { "id": "Golem1", "name": "Enchanted Oil", "description": "Crystal Golem output x 2.", "type": "building", "target": "Golem", "bonus": 2, "cost": 10000000, "requiredCount": 20 },
+    { "id": "Golem2", "name": "Reinforced Limbs", "description": "Crystal Golem output x 3.", "type": "building", "target": "Golem", "bonus": 3, "cost": 75000000, "requiredCount": 75 },
+    { "id": "Golem3", "name": "Autonomous Process", "description": "Crystal Golem output x 5.", "type": "building", "target": "Golem", "bonus": 5, "cost": 300000000, "requiredCount": 150 },
+  
+    { "id": "Lab1", "name": "Advanced Alchemy", "description": "Rune Laboratory output x 2.", "type": "building", "target": "Lab", "bonus": 2, "cost": 15000000, "requiredCount": 10 },
+    { "id": "Lab2", "name": "Continuous Synthesis", "description": "Rune Laboratory output x 4.", "type": "building", "target": "Lab", "bonus": 4, "cost": 150000000, "requiredCount": 50 },
+    { "id": "Lab3", "name": "Elemental Catalyst", "description": "Rune Laboratory output x 8.", "type": "building", "target": "Lab", "bonus": 8, "cost": 800000000, "requiredCount": 100 },
+  
+    { "id": "Nexus1", "name": "Efficient Nodes", "description": "Astral Nexus output x 2.", "type": "building", "target": "Nexus", "bonus": 2, "cost": 100000000, "requiredCount": 5 },
+    { "id": "Nexus2", "name": "Planetary Harmony", "description": "Astral Nexus output x 3.", "type": "building", "target": "Nexus", "bonus": 3, "cost": 600000000, "requiredCount": 25 },
+    { "id": "Nexus3", "name": "Singularity Link", "description": "Astral Nexus output x 5.", "type": "building", "target": "Nexus", "bonus": 5, "cost": 3000000000, "requiredCount": 50 },
+  
+    { "id": "Plane1", "name": "Trapped Essence", "description": "Plane Shard output x 2.", "type": "building", "target": "Plane", "bonus": 2, "cost": 4000000000, "requiredCount": 10 },
+    { "id": "Plane2", "name": "Sacrificial Rite", "description": "Plane Shard output x 5.", "type": "building", "target": "Plane", "bonus": 5, "cost": 25000000000, "requiredCount": 30 },
+    { "id": "Plane3", "name": "Dimensional Shift", "description": "Plane Shard output x 10.", "type": "building", "target": "Plane", "bonus": 10, "cost": 100000000000, "requiredCount": 60 },
+  
+    { "id": "Forge1", "name": "Mini Black Hole", "description": "Star Forge output x 2.", "type": "building", "target": "Forge", "bonus": 2, "cost": 10000000000, "requiredCount": 5 },
+    { "id": "Forge2", "name": "Controlled Supernova", "description": "Star Forge output x 4.", "type": "building", "target": "Forge", "bonus": 4, "cost": 75000000000, "requiredCount": 15 },
+    { "id": "Forge3", "name": "Stellar Nucleosynthesis", "description": "Star Forge output x 8.", "type": "building", "target": "Forge", "bonus": 8, "cost": 300000000000, "requiredCount": 30 },
+  
+    { "id": "Grand1", "name": "Eternal Spring", "description": "Grand Rune output x 3.", "type": "building", "target": "Grand", "bonus": 3, "cost": 100000000000, "requiredCount": 1 },
+    { "id": "Grand2", "name": "Transcendence", "description": "Grand Rune output x 5.", "type": "building", "target": "Grand", "bonus": 5, "cost": 500000000000, "requiredCount": 5 },
+    { "id": "Grand3", "name": "Source of All", "description": "Grand Rune output x 10.", "type": "building", "target": "Grand", "bonus": 10, "cost": 2000000000000, "requiredCount": 10 }
+  ]

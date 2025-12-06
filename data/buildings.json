@@ -1,0 +1,72 @@
+[
+    {
+      "id": "ArcaneDust",
+      "name": "Arcane Dust",
+      "description": "The remnants of powerful magic, slowly condensing Mana.",
+      "baseCost": 10,
+      "baseMps": 0.1
+    },
+    {
+      "id": "Apprentice",
+      "name": "Apprentice Mage",
+      "description": "Learning how to channel ambient Mana.",
+      "baseCost": 100,
+      "baseMps": 1
+    },
+    {
+      "id": "Tower",
+      "name": "Mana Tower",
+      "description": "A beacon concentrating Mana from the local environment.",
+      "baseCost": 1100,
+      "baseMps": 8
+    },
+    {
+      "id": "Portal",
+      "name": "Aether Gate",
+      "description": "Opening small rifts to Mana-rich dimensions.",
+      "baseCost": 12000,
+      "baseMps": 47
+    },
+    {
+      "id": "Golem",
+      "name": "Crystal Golem",
+      "description": "An animated construct that continuously processes raw crystal.",
+      "baseCost": 130000,
+      "baseMps": 260
+    },
+    {
+      "id": "Lab",
+      "name": "Rune Laboratory",
+      "description": "A facility for stabilizing and amplifying Mana energy.",
+      "baseCost": 1400000,
+      "baseMps": 1400
+    },
+    {
+      "id": "Nexus",
+      "name": "Astral Nexus",
+      "description": "A centralized hub optimizing the entire Mana network.",
+      "baseCost": 20000000,
+      "baseMps": 7800
+    },
+    {
+      "id": "Plane",
+      "name": "Plane Shard",
+      "description": "A captured fragment of an entire Plane of Existence dedicated to Mana generation.",
+      "baseCost": 330000000,
+      "baseMps": 44000
+    },
+    {
+      "id": "Forge",
+      "name": "Star Forge",
+      "description": "Harnessing stellar energy to forge pure Mana.",
+      "baseCost": 5100000000,
+      "baseMps": 250000
+    },
+    {
+      "id": "Grand",
+      "name": "Grand Rune",
+      "description": "The ultimate source. Generating Mana from the Void itself.",
+      "baseCost": 75000000000,
+      "baseMps": 1800000
+    }
+  ]
