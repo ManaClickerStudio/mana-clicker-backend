@@ -1,13 +1,9 @@
+import "dotenv/config"; // Load env vars before anything else
 import express from "express";
 import mongoose from "mongoose";
 import cors from "cors";
-import dotenv from "dotenv";
-import authRoutes from "./routes/authRoutes.js";
 import gameRoutes from "./routes/gameRoutes.js";
 import dataRoutes from "./routes/dataRoutes.js";
-
-// Load Environment Variables
-dotenv.config();
 
 // Create Express App
 const app = express();
@@ -43,7 +39,6 @@ app.get("/", (req, res) => {
 });
 
 // API Routes
-app.use("/api/auth", authRoutes);
 app.use("/api/game", gameRoutes);
 app.use("/api/data", dataRoutes);
 
