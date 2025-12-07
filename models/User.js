@@ -5,14 +5,15 @@ const Schema = mongoose.Schema;
 const userSchema = new Schema(
   {
     // Auth
-    username: {
+    clerkId: {
       type: String,
       required: true,
       unique: true,
     },
-    password: {
+    username: {
       type: String,
-      required: true,
+      // Username is now managed by Clerk/Frontend display, but we'll keep it for leaderboards
+      required: false,
     },
     // User Stats
     mana: {
