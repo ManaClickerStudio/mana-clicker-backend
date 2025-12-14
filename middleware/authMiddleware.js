@@ -1,7 +1,7 @@
 import { clerkClient } from "@clerk/clerk-sdk-node";
 import User from "../models/User.js";
 
-// Protect Route with Clerk
+// Authorization Middleware - verifies Clerk token
 export const protect = async (req, res, next) => {
   try {
     const token = req.headers.authorization?.split(" ")[1];
@@ -19,10 +19,9 @@ export const protect = async (req, res, next) => {
     const decodedToken = await clerkClient.verifyToken(token);
     const clerkId = decodedToken.sub;
 
-    // Find user in MongoDB
     let user = await User.findOne({ clerkId });
 
-    // Auto-Sync: Create user if not exists
+    // Auto-sync: create user if not exists
     if (!user) {
       try {
         const clerkUser = await clerkClient.users.getUser(clerkId);
@@ -37,7 +36,6 @@ export const protect = async (req, res, next) => {
         });
       } catch (err) {
         console.error("Error syncing user from Clerk:", err);
-        // Fallback
         const timestamp = Date.now();
         user = await User.create({
           clerkId,

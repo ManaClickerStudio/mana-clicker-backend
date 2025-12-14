@@ -1,0 +1,115 @@
+[
+  {
+    "id": "RuneOfBeginnings",
+    "name": "Rune of Beginnings",
+    "description": "Start with 1,000 Mana after each Ascension.",
+    "cost": 10,
+    "effect": {
+      "type": "starting_mana",
+      "value": 1000
+    },
+    "maxLevel": 1
+  },
+  {
+    "id": "RuneOfMemory",
+    "name": "Rune of Memory",
+    "description": "Retain 10% of your buildings after Ascension (rounded down).",
+    "cost": 50,
+    "effect": {
+      "type": "building_retention",
+      "value": 0.1
+    },
+    "maxLevel": 1
+  },
+  {
+    "id": "RuneOfAcceleration",
+    "name": "Rune of Acceleration",
+    "description": "Permanently increase base MPS by 5% (stacks with each purchase).",
+    "cost": 25,
+    "effect": {
+      "type": "base_mps_mult",
+      "value": 1.05
+    },
+    "maxLevel": 10
+  },
+  {
+    "id": "RuneOfTheClick",
+    "name": "Rune of the Click",
+    "description": "Permanently add +1 to your base Mana Per Click.",
+    "cost": 15,
+    "effect": {
+      "type": "base_mpc_add",
+      "value": 1
+    },
+    "maxLevel": 20
+  },
+  {
+    "id": "RuneOfAutomation",
+    "name": "Rune of Automation",
+    "description": "Unlock the Auto-Clicker feature after Ascension.",
+    "cost": 100,
+    "effect": {
+      "type": "unlock_autoclicker",
+      "value": true
+    },
+    "maxLevel": 1
+  },
+  {
+    "id": "RuneOfEvents",
+    "name": "Rune of Events",
+    "description": "Increase Mana Surge spawn chance by 25%.",
+    "cost": 75,
+    "effect": {
+      "type": "surge_chance_mult",
+      "value": 1.25
+    },
+    "maxLevel": 1
+  },
+  {
+    "id": "RuneOfWisdom",
+    "name": "Rune of Wisdom",
+    "description": "Gain 10% more Essence from future Ascensions.",
+    "cost": 200,
+    "effect": {
+      "type": "essence_gain_mult",
+      "value": 1.1
+    },
+    "maxLevel": 5
+  },
+  {
+    "id": "RuneOfWealth",
+    "name": "Rune of Wealth",
+    "description": "Unlock the Auto-Buyer feature (requires 5 Ascensions).",
+    "cost": 150,
+    "effect": {
+      "type": "unlock_autobuyer",
+      "value": true
+    },
+    "requiredAscensions": 5,
+    "maxLevel": 1
+  },
+  {
+    "id": "RuneOfMastery",
+    "name": "Rune of Mastery",
+    "description": "All building upgrades are 10% more effective.",
+    "cost": 100,
+    "effect": {
+      "type": "building_upgrade_mult",
+      "value": 1.1
+    },
+    "maxLevel": 3
+  },
+  {
+    "id": "RuneOfTranscendence",
+    "name": "Rune of Transcendence",
+    "description": "Unlock Auto-Ascension feature (requires 25 Ascensions).",
+    "cost": 500,
+    "effect": {
+      "type": "unlock_auto_ascension",
+      "value": true
+    },
+    "requiredAscensions": 25,
+    "maxLevel": 1
+  }
+]
+

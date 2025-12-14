@@ -1,0 +1,59 @@
+[
+  {
+    "id": "GoldenOrb",
+    "name": "Golden Orb",
+    "description": "A radiant orb of pure mana energy!",
+    "effect": {
+      "type": "production_mult",
+      "multiplier": 7,
+      "duration": 77
+    },
+    "timeToClick": 13,
+    "probability": 0.70,
+    "color": "#FFD700",
+    "icon": "orb"
+  },
+  {
+    "id": "ClickFrenzy",
+    "name": "Click Frenzy",
+    "description": "Your clicks surge with unstoppable power!",
+    "effect": {
+      "type": "click_mult",
+      "multiplier": 777,
+      "duration": 13
+    },
+    "timeToClick": 10,
+    "probability": 0.15,
+    "color": "#FF4500",
+    "icon": "lightning"
+  },
+  {
+    "id": "BuildingBoost",
+    "name": "Building Surge",
+    "description": "One of your buildings enters overdrive!",
+    "effect": {
+      "type": "building_mult",
+      "multiplier": 10,
+      "duration": 60,
+      "targetRandom": true
+    },
+    "timeToClick": 8,
+    "probability": 0.10,
+    "color": "#9932CC",
+    "icon": "building"
+  },
+  {
+    "id": "LuckyDrop",
+    "name": "Lucky Drop",
+    "description": "A massive chunk of crystallized mana!",
+    "effect": {
+      "type": "instant_mana",
+      "formula": "mps * 900"
+    },
+    "timeToClick": 6,
+    "probability": 0.05,
+    "color": "#00FF7F",
+    "icon": "gem"
+  }
+]
+

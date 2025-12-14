@@ -1,0 +1,103 @@
+[
+  {
+    "id": "SwiftFingers",
+    "name": "Swift Fingers",
+    "description": "+50% Mana Per Click",
+    "path": "hand",
+    "tier": 1,
+    "essenceCost": 20,
+    "effect": { "type": "mpc_mult", "value": 1.5 },
+    "requires": []
+  },
+  {
+    "id": "ComboMaster",
+    "name": "Combo Master",
+    "description": "Rapid clicking (5+ clicks/sec) grants x2 MPC for 3 seconds.",
+    "path": "hand",
+    "tier": 2,
+    "essenceCost": 50,
+    "effect": { "type": "combo_bonus", "threshold": 5, "multiplier": 2, "duration": 3 },
+    "requires": ["SwiftFingers"]
+  },
+  {
+    "id": "ClickStorm",
+    "name": "Click Storm",
+    "description": "Every 100 clicks triggers a mini Click Frenzy (x10 MPC for 5 seconds).",
+    "path": "hand",
+    "tier": 3,
+    "essenceCost": 100,
+    "effect": { "type": "click_storm", "clicksRequired": 100, "multiplier": 10, "duration": 5 },
+    "requires": ["ComboMaster"]
+  },
+  {
+    "id": "DeepFoundations",
+    "name": "Deep Foundations",
+    "description": "All buildings cost 15% less.",
+    "path": "tower",
+    "tier": 1,
+    "essenceCost": 20,
+    "effect": { "type": "building_cost_mult", "value": 0.85 },
+    "requires": []
+  },
+  {
+    "id": "IdleEfficiency",
+    "name": "Idle Efficiency",
+    "description": "+25% MPS when inactive for more than 5 minutes.",
+    "path": "tower",
+    "tier": 2,
+    "essenceCost": 50,
+    "effect": { "type": "idle_bonus", "inactiveMinutes": 5, "multiplier": 1.25 },
+    "requires": ["DeepFoundations"]
+  },
+  {
+    "id": "MassProduction",
+    "name": "Mass Production",
+    "description": "Every 50 buildings of the same type grants +1% global MPS.",
+    "path": "tower",
+    "tier": 3,
+    "essenceCost": 100,
+    "effect": { "type": "mass_production", "buildingsRequired": 50, "bonusPercent": 1 },
+    "requires": ["IdleEfficiency"]
+  },
+  {
+    "id": "LuckyCharm",
+    "name": "Lucky Charm",
+    "description": "+15% chance for Mana Surges to appear.",
+    "path": "fortune",
+    "tier": 1,
+    "essenceCost": 20,
+    "effect": { "type": "surge_chance_mult", "value": 1.15 },
+    "requires": []
+  },
+  {
+    "id": "ExtendedBlessing",
+    "name": "Extended Blessing",
+    "description": "All boost effects last 25% longer.",
+    "path": "fortune",
+    "tier": 2,
+    "essenceCost": 50,
+    "effect": { "type": "boost_duration_mult", "value": 1.25 },
+    "requires": ["LuckyCharm"]
+  },
+  {
+    "id": "GoldenTouch",
+    "name": "Golden Touch",
+    "description": "Mana Surge rewards are 50% more effective.",
+    "path": "fortune",
+    "tier": 3,
+    "essenceCost": 100,
+    "effect": { "type": "surge_reward_mult", "value": 1.5 },
+    "requires": ["ExtendedBlessing"]
+  },
+  {
+    "id": "Transcendence",
+    "name": "Transcendence",
+    "description": "+10% to ALL bonuses. Essence requirements for Ascension reduced by 25%.",
+    "path": "ultimate",
+    "tier": 4,
+    "essenceCost": 300,
+    "effect": { "type": "ultimate", "globalBonus": 1.1, "essenceReduction": 0.75 },
+    "requires": ["ClickStorm", "MassProduction", "GoldenTouch"]
+  }
+]
+
