@@ -6,3 +6,7 @@ dist-ssr
 
 # environment variables
 .env
+.env.development
+.env.production
+.env.local
+!.env.example
